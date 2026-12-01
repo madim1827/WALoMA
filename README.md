@@ -61,8 +61,6 @@ Runs are not bit-for-bit reproducible on GPU (cuDNN and LoRA nondeterminism), so
 
 The checkpoint (`model_checkpoint.pth`, md5 `6e71954a6ee5d603b34e6234f1044694`) was pretrained on 24 DeepMIMO sub-6 GHz (3.5 GHz) scenarios: `city_0` … `city_19`, `asu_campus_3p5`, `o1_3p5`, `boston5G_3p5` and `o1b_3p5`. It used 4×4 patches, a 75 % mask ratio, AdamW (lr 5e-4, weight decay 0.05), 5 warmup epochs followed by cosine decay, and batch size 128. The released weights are the best-validation-reconstruction epoch (275).
 
-That set includes the six cities that WiMAE/ContraWiMAE hold out (Denver, Fort Worth, Oklahoma, Indianapolis, Santa Clara and San Diego), so **do not treat those cities as unseen when evaluating this checkpoint.** The DeepMIMO O1 scenario was also in pretraining. DeepMIMO `city_37_seoul_3p5` was not, and it serves as a held-out scene.
-
 ## Layout
 
 ```
