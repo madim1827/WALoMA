@@ -4,8 +4,6 @@ Code and pretrained weights for **WALoMA: A Multitask Wireless Foundation Model 
 
 WALoMA is a small masked-autoencoder transformer (d_model 64, 12 encoder layers, about 0.8 M parameters) pretrained on DeepMIMO channels. Its learned 2D positional encoding (one table per antenna axis and one per subcarrier axis) is resized with `F.interpolate` to whatever patch grid the input produces. One checkpoint therefore takes channels of any antenna × subcarrier size and any patch shape. Downstream tasks adapt the encoder with LoRA and a small task head.
 
-Weights are also on Hugging Face: `HF_USER/WALoMA-v1`.
-
 ## Install
 
 ```bash
