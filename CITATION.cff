@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use WALoMA, please cite the paper below."
+title: "WALoMA v1"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/madim1827/WALoMA"
+authors:
+  - family-names: Makin
+    given-names: Madi
+  - family-names: Abdallah
+    given-names: Asmaa
+  - family-names: Celik
+    given-names: Abdulkadir
+  - family-names: Eltawil
+    given-names: Ahmed M.
+preferred-citation:
+  type: article
+  title: "WALoMA: A Multitask Wireless Foundation Model via Adaptive Low-Rank Masked Autoencoders"
+  authors:
+    - family-names: Makin
+      given-names: Madi
+    - family-names: Abdallah
+      given-names: Asmaa
+    - family-names: Celik
+      given-names: Abdulkadir
+    - family-names: Eltawil
+      given-names: Ahmed M.
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2607.25763"

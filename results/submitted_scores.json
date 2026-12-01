@@ -1,0 +1,23 @@
+{
+  "task_1": {
+    "task": "LoS/NLoS classification (F1)",
+    "score": 0.9666666666666667
+  },
+  "task_2": {
+    "task": "Sub-6 GHz -> mmWave beam prediction (top-1 F1)",
+    "score": 0.7999608588045365
+  },
+  "task_3": {
+    "task": "Channel interpolation (1 - normalized NMSE dB)",
+    "score": 0.8578440546989441
+  },
+  "task_4": {
+    "task": "Channel estimation (1 - normalized NMSE dB)",
+    "score": 0.9957830309867859
+  },
+  "task_5": {
+    "task": "Localization (1 - err_m/100)",
+    "score": 0.7525795698165894
+  },
+  "composite": 0.8745668361947045
+}
